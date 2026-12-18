@@ -2,7 +2,7 @@
 
 Platform-agnostic Agent Skill for writing and validating submission-ready bug bounty / vulnerability reports.
 
-Supports **YesWeHack / YesWeHack Dojo** out of the box, with a pluggable per-platform format so HackerOne, Intigriti, Bugcrowd, and others can be added without changing the core workflow.
+Supports **YesWeHack ** out of the box, with a pluggable per-platform format so HackerOne, Intigriti, Bugcrowd, and others can be added without changing the core workflow.
 
 ## Features
 
